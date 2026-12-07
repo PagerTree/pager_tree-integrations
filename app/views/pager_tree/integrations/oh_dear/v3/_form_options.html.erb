@@ -1,0 +1,10 @@
+<div class="grid grid-cols-1 gap-4">
+  <div class="form-group group" data-controller="password-visibility">
+    <%= form.label :option_webhook_signing_secret %>
+    <%= form.password_field :option_webhook_signing_secret, value: form.object.option_webhook_signing_secret, class: "form-control", data: { password_visibility_target: "input" } %>
+    <div class="flex justify-between">
+      <p class="form-hint"><%== t(".option_webhook_signing_secret_hint_html") %></p>
+      <%= render partial: "shared/password_visibility_button" %>
+    </div>
+  </div>
+</div>

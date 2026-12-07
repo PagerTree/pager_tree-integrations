@@ -147,6 +147,10 @@ new_relic_v3:
   type: "PagerTree::Integrations::NewRelic::V3"
   # options: no_options
 
+oh_dear_v3:
+  type: "PagerTree::Integrations::OhDear::V3"
+  # options: no_options
+
 outgoing_webhook_v3:
   type: "PagerTree::Integrations::OutgoingWebhook::V3"
   options:
