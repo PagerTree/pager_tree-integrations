@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/PagerTree/pager_tree-integrations/compare/v1.1.7...v1.2.0) (2026-12-07)
+
+
+### Features
+
+* **email:** default new email integrations to relaxed_2 sanitization ([#161](https://github.com/PagerTree/pager_tree-integrations/issues/161)) ([4470021](https://github.com/PagerTree/pager_tree-integrations/commit/44700212532b445588a6ab5c7845245050c804e6))
+
 ## [1.1.7](https://github.com/PagerTree/pager_tree-integrations/compare/v1.1.6...v1.1.7) (2026-07-16)
 
 
