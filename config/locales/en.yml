@@ -201,6 +201,13 @@ en:
               groups:
                 configuration: "Configuration"
                 advanced: "Advanced"
+      oh_dear:
+        v3:
+          form_options:
+            option_webhook_signing_secret_hint_html: "Optional: Your Oh Dear <b>Webhook signing secret</b> (Team settings &rarr; Notifications). When set, requests without a valid <code>OhDear-Signature</code> header are rejected."
+          show_options:
+            groups:
+              configuration: "Configuration"
       outgoing_webhook:
         v3:
           form_options:
@@ -378,6 +385,8 @@ en:
         option_bearer_token: "Logic Monitor Bearer Token"
         option_logic_monitor_account_name: "Logic Monitor Account Name"
         option_alert_acknowledged: "Acknowledge in Logic Monitor"
+      "pager_tree/integrations/oh_dear/v3":
+        option_webhook_signing_secret: "Webhook Signing Secret"
       "pager_tree/integrations/sentry/v3":
         option_client_secret: "Sentry Client Secret"
         option_authorization_token: "Authorization Token"
